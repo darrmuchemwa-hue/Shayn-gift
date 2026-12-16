@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html> 
+<head>
+<meta charset="UTF-8">
+<style> 
+body { 
+background-color: #4b101f;
+color: #fff1e6;
+text-align: center;
+font-family: Georgia;
+padding: 60px 20px;}
+button {
+background-color: #fff1e6;
+color: #4b101f;
+padding: 15px 25px;
+border: none;
+border-radius: 25px;
+font-size: 16px} 
+
+
+</style>
+<title> A Little Something For You </title> 
+</head> 
+<body>
+
+<h1> A Little Something For You</h1>
+<p> Hey you...</p>
+<p>I made something special for you.</p>
+<p> I hope it makes you smile. </p>
+<div onclick="openGift()" style="font-size:80px;cursor:pointer;"> 🎁 </div> <p> Tap the gift to open </p>
+<div id="surprise" style="display:none;">
+<h2> For my babby </h2>
+<p> I hope you never forget how appreciated and valued you are ever since the 8th Of May 2026". </p>
+<button onclick="showLetter()">Read my letter </button>
+<div id="letter" style="display:none;">
+<h3> A letter for my nonchalant boyfriend </h3>
+<p>
+I love you Shayn Deine Simbarashe Junior Mugara. I know sometimes I don't say it enough, but I genuinely appreciate you. I love how you make me laugh, how you listen to me and how you always seem to have something to say.Even our conversations about absolutely nothing mean something to me.</p>
+<p> I also appreciate that you're vwilling to listen, grow and make changes. It shows me that you care and I don't take that for granted. </p> <p>
+Thank you for being you, for the laughter, the conversations and all the little things that make having you in my life special </p>
+<p>Yes this ishow nerdy I am. When I wasn't replying, I was making this </p> 
+<p> PS: My laptop has no emojis but I'm pretty sure you can imagine the ones I would use. Mwuah </p>
+<h2> One Last Thing </h2>
+<p> Thank you for being part of my life. I'm really glad it's you. </p> 
+<p> With love, always </p>
+<p> Darssss! </p>
+
+</div>
+<button onclick="showReasons()">Things I Appreciate About You </button> 
+<div id="reasons" style="display:none;">
+<h3> You put effort even though sometimes I put bare minimum</h3>
+<p> You make me laugh all the time.</p>
+<p> You listen to my random thoughts, stories or when i yap about my friends.</p>
+<p> I think you probably love me </p>
+<button onclick="showReminder()">A little Reminder</button>
+<div id="reminder" style="display:none;"> 
+<h3> Never Forget </h3>
+<p> I LOVE YOUU! You are appreciated and worth so much more than you realise.</p>
+
+</div>
+<script>
+function openGift(){
+document.getElementById("surprise").style.display= "block";}
+function showLetter(){
+document.getElementById("letter").style.display = "block"; }
+function showReasons() {
+document.getElementById("reasons").style.display = "block";}
+function showReminder() {
+document.getElementById("reminder").style.display = "block"; }
+</script>
+
+
+
+
+
+
+</body>
+</html> 
